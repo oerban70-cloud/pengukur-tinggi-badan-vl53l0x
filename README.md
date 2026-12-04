@@ -9,7 +9,7 @@ OLED — lengkap dengan bunyi buzzer sekali sebagai tanda pengukuran
 selesai.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/asiW-l3cTD0
 
 ## Komponen
 
